@@ -1,0 +1,503 @@
+{
+  "date": "2026-11-30",
+  "source": "designs/CRM智能助手vzyh_2026.9.23.pen",
+  "pages": [
+    {
+      "id": "RDAkl",
+      "name": "P10.1 赢单领航员 · 搜索具体商机",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.1.html"
+    },
+    {
+      "id": "lmNM8",
+      "name": "P10.0 客户经营 · 客户、线索、商机、商务活动",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.0.html"
+    },
+    {
+      "id": "iOMva",
+      "name": "P10.6 阶段定义 · M/P/T分页与当前阶段标记",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.6.html"
+    },
+    {
+      "id": "m23o3",
+      "name": "P10.16 普通对话 · 左侧历史气泡与右侧新对话",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.16.html"
+    },
+    {
+      "id": "cPYyw",
+      "name": "P10.18 画像管理 · 个人画像仅本人可见",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.18.html"
+    },
+    {
+      "id": "XTHnc",
+      "name": "P10.8 项目画像详情 · 六模块与共享概况",
+      "width": 1440,
+      "height": 1510,
+      "file": "P10.8.html"
+    },
+    {
+      "id": "Orxrp",
+      "name": "P10.17 对话历史 · 领航员标记及商机、客户编号",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.17.html"
+    },
+    {
+      "id": "jCFRU",
+      "name": "P10.29 管理员设置 · 在线模型 API",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.29.html"
+    },
+    {
+      "id": "s78kor",
+      "name": "P10.30 储能销售知识库 · 原创活动指引",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.30.html"
+    },
+    {
+      "id": "IpgD0",
+      "name": "P10.4 领航员对话 · S与M/P/T标识、画像气泡入口",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.4.html"
+    },
+    {
+      "id": "xvbSn",
+      "name": "P10.5 MPT画布 · 当前阶段与PC完整矩阵",
+      "width": 1440,
+      "height": 1460,
+      "file": "P10.5.html"
+    },
+    {
+      "id": "Krvoi",
+      "name": "P10.3 领航员对话 · 未评估提示折叠与开始评估",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.3.html"
+    },
+    {
+      "id": "NdSsu",
+      "name": "P10.9 MPT评估 · 选择项目落地成熟度",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.9.html"
+    },
+    {
+      "id": "DPG4I",
+      "name": "P10.10 MPT核对 · 逐题状态与情况补充",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.10.html"
+    },
+    {
+      "id": "SVwwR",
+      "name": "P10.12 MPT评估 · 订单归属阶段",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.12.html"
+    },
+    {
+      "id": "uXDHn",
+      "name": "P10.13 MPT评估 · 独立采购阶段",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.13.html"
+    },
+    {
+      "id": "wzOPa",
+      "name": "P10.15 商机会话 · 简短结论、项目简述与推进待办",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.15.html"
+    },
+    {
+      "id": "CGOeG",
+      "name": "P10.14 项目画像详情 · 个人推进与关键事项时间线",
+      "width": 1440,
+      "height": 1510,
+      "file": "P10.14.html"
+    },
+    {
+      "id": "jdcAt",
+      "name": "P10.7 阶段定位图 · 阶段名称、当前位置与全屏入口",
+      "width": 1440,
+      "height": 1280,
+      "file": "P10.7.html"
+    },
+    {
+      "id": "z5IqiX",
+      "name": "P10.114 赢单领航员知识库 · 模块入口",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.114.html"
+    },
+    {
+      "id": "P17B9p",
+      "name": "P10.115 赢单领航员知识库 · 阶段定义清单",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.115.html"
+    },
+    {
+      "id": "xWykt",
+      "name": "P10.116 赢单领航员知识库 · 阶段判断规则清单",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.116.html"
+    },
+    {
+      "id": "G0I2kI",
+      "name": "P10.117 赢单领航员知识库 · 画像事项与活动清单",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.117.html"
+    },
+    {
+      "id": "lbjGu",
+      "name": "P10.118 赢单领航员知识库 · 追问问题清单",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.118.html"
+    },
+    {
+      "id": "c59EW",
+      "name": "P10.119 赢单领航员知识库 · M×P策略清单",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.119.html"
+    },
+    {
+      "id": "S0suM7",
+      "name": "P10.120 赢单领航员知识库 · 风险规则清单",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.120.html"
+    },
+    {
+      "id": "wj6vT",
+      "name": "P10.121 赢单领航员知识库 · 资源能力与联系清单",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.121.html"
+    },
+    {
+      "id": "M5xit",
+      "name": "P10.122 赢单领航员知识库 · 按模块导入Excel",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.122.html"
+    },
+    {
+      "id": "ZFUVQ",
+      "name": "P10.123 赢单领航员知识库 · 导入内容确认",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.123.html"
+    },
+    {
+      "id": "puPw7",
+      "name": "P10.124 赢单领航员知识库 · 本模块版本记录与回退",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.124.html"
+    },
+    {
+      "id": "YYEvX",
+      "name": "P10.125 赢单领航员知识库 · 阶段定义完整内容",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.125.html"
+    },
+    {
+      "id": "HR6FM",
+      "name": "P10.126 赢单领航员知识库 · 阶段判断规则完整内容",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.126.html"
+    },
+    {
+      "id": "Hbt8I",
+      "name": "P10.127 赢单领航员知识库 · 画像事项与活动完整内容",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.127.html"
+    },
+    {
+      "id": "GkoAc",
+      "name": "P10.128 赢单领航员知识库 · 追问问题完整内容",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.128.html"
+    },
+    {
+      "id": "DOGew",
+      "name": "P10.129 赢单领航员知识库 · M×P策略完整内容",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.129.html"
+    },
+    {
+      "id": "yImfh",
+      "name": "P10.130 赢单领航员知识库 · 风险规则完整内容",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.130.html"
+    },
+    {
+      "id": "w8xqK",
+      "name": "P10.131 赢单领航员知识库 · 资源能力与联系完整内容",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.131.html"
+    },
+    {
+      "id": "M22Bm",
+      "name": "P10.2 商机概览 · 基础信息、商机阶段与历史对话",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.2.html"
+    },
+    {
+      "id": "KaTtr",
+      "name": "P10.141 赢单领航员知识库 · Excel模板与规范行示意",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.141.html"
+    },
+    {
+      "id": "PCqro",
+      "name": "P21.0 赢单领航员 · 仅搜索具体商机",
+      "width": 390,
+      "height": 844,
+      "file": "P21.0.html"
+    },
+    {
+      "id": "ieQEV",
+      "name": "P21.15 普通对话 · 统一输入框、历史与新对话",
+      "width": 390,
+      "height": 844,
+      "file": "P21.15.html"
+    },
+    {
+      "id": "ahSHo",
+      "name": "P21.1 商机概览 · 基础信息、画像与历史",
+      "width": 390,
+      "height": 844,
+      "file": "P21.1.html"
+    },
+    {
+      "id": "s4xaN",
+      "name": "P21.2 领航员对话 · 可折叠提示与开始评估",
+      "width": 390,
+      "height": 844,
+      "file": "P21.2.html"
+    },
+    {
+      "id": "kvmY6",
+      "name": "P21.5 MPT画布 · M、P、T当前阶段与推进建议",
+      "width": 390,
+      "height": 844,
+      "file": "P21.5.html"
+    },
+    {
+      "id": "MsXYK",
+      "name": "P21.8 MPT评估 · 项目落地成熟度选择",
+      "width": 390,
+      "height": 844,
+      "file": "P21.8.html"
+    },
+    {
+      "id": "GJZXK",
+      "name": "P21.9 MPT核对 · 单题状态与情况补充",
+      "width": 390,
+      "height": 844,
+      "file": "P21.9.html"
+    },
+    {
+      "id": "TGykz",
+      "name": "P21.16 历史对话 · 商机与客户关联信息",
+      "width": 390,
+      "height": 844,
+      "file": "P21.16.html"
+    },
+    {
+      "id": "cxOhg",
+      "name": "P21.13 项目画像详情 · 六模块与共享概况",
+      "width": 390,
+      "height": 1440,
+      "file": "P21.13.html"
+    },
+    {
+      "id": "ycoe3",
+      "name": "P21.12 MPT评估 · 独立采购阶段",
+      "width": 390,
+      "height": 844,
+      "file": "P21.12.html"
+    },
+    {
+      "id": "pOXWa",
+      "name": "P21.11 MPT评估 · 订单归属阶段",
+      "width": 390,
+      "height": 844,
+      "file": "P21.11.html"
+    },
+    {
+      "id": "oeJTW",
+      "name": "P21.6 阶段定义 · M/P/T分页浏览",
+      "width": 390,
+      "height": 844,
+      "file": "P21.6.html"
+    },
+    {
+      "id": "gzHSN",
+      "name": "P21.7 阶段定位图 · 全屏、完整轴名称与当前位置",
+      "width": 390,
+      "height": 844,
+      "file": "P21.7.html"
+    },
+    {
+      "id": "q0acL",
+      "name": "P21.14 项目画像详情 · 个人推进与关键事项时间线",
+      "width": 390,
+      "height": 1440,
+      "file": "P21.14.html"
+    },
+    {
+      "id": "bk3rf",
+      "name": "P21.4 领航员对话 · 当前阶段与输入区气泡",
+      "width": 390,
+      "height": 844,
+      "file": "P21.4.html"
+    },
+    {
+      "id": "Q701R",
+      "name": "P21.17 客户经营 · 四类实体入口与领航员悬浮球",
+      "width": 390,
+      "height": 844,
+      "file": "P21.17.html"
+    },
+    {
+      "id": "z4Lcm",
+      "name": "P21.18 客户列表 · 搜索、分页与详情入口",
+      "width": 390,
+      "height": 844,
+      "file": "P21.18.html"
+    },
+    {
+      "id": "IxSs9",
+      "name": "P21.19 线索列表 · 搜索与实体记录",
+      "width": 390,
+      "height": 844,
+      "file": "P21.19.html"
+    },
+    {
+      "id": "sJUtF",
+      "name": "P21.20 商机列表 · 商机阶段与领航员入口",
+      "width": 390,
+      "height": 844,
+      "file": "P21.20.html"
+    },
+    {
+      "id": "tzDbv",
+      "name": "P21.21 商务活动列表 · 时间与活动详情入口",
+      "width": 390,
+      "height": 844,
+      "file": "P21.21.html"
+    },
+    {
+      "id": "e5sUS",
+      "name": "P21.22 工具箱 · 已实现能力入口",
+      "width": 390,
+      "height": 844,
+      "file": "P21.22.html"
+    },
+    {
+      "id": "JoQ15",
+      "name": "P21.3 商机会话 · AI分析与继续追问",
+      "width": 390,
+      "height": 844,
+      "file": "P21.3.html"
+    },
+    {
+      "id": "Vbzd2",
+      "name": "P21.23 画像管理 · 个人画像",
+      "width": 390,
+      "height": 844,
+      "file": "P21.23.html"
+    },
+    {
+      "id": "XVp7W",
+      "name": "P10.20 商机会话 · 按需资源及COME／邮箱联系",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.20.html"
+    },
+    {
+      "id": "XJ3hi",
+      "name": "P10.21 推进建议 · 添加项目待办并确认",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.21.html"
+    },
+    {
+      "id": "hClC7",
+      "name": "P10.22 MPT评估 · 最终提交并更新项目画像",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.22.html"
+    },
+    {
+      "id": "UDiE8",
+      "name": "P10.23 项目画像 · 编辑字段及保存",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.23.html"
+    },
+    {
+      "id": "Dc6qG",
+      "name": "P10.19 画像管理 · 搜索具体商机",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.19.html"
+    },
+    {
+      "id": "i4IID",
+      "name": "P21.24 画像管理 · 搜索具体商机",
+      "width": 390,
+      "height": 1000,
+      "file": "P21.24.html"
+    },
+    {
+      "id": "VOohF",
+      "name": "P21.25 可协调资源 · COME样例与邮箱",
+      "width": 390,
+      "height": 1000,
+      "file": "P21.25.html"
+    },
+    {
+      "id": "wHoyI",
+      "name": "P10.24 COME3.0 · 样例对话入口",
+      "width": 1440,
+      "height": 1000,
+      "file": "P10.24.html"
+    },
+    {
+      "id": "yOdm9",
+      "name": "P21.10 MPT评估 · 最终提交项目画像",
+      "width": 390,
+      "height": 1000,
+      "file": "P21.10.html"
+    }
+  ]
+}
