@@ -2,7 +2,7 @@
 
 ## Dynamics 365 / Dataverse 自开发实施方案
 
-版本：V1.2　日期：2026-11-30
+版本：V1.3　日期：2026-11-30
 用途：D365集成、实体建模、前后端开发、原型走查与验收。
 
 **基线：** 11月26日应用发布faabe21、11月27日GitHub main原型发布bb371f2及当前仓库代码。当前产品仍是自研前端、BFF、Mock CRM和SQLite；本文中的Dataverse实体、Entra认证、分布式租约及Custom API是接入设计，不能当成已完成租户实施。原型编号和画板名称由Pencil MCP读取，不重新编号。HTML是逐画板静态导出，用于界面走查，不提供真实登录、AI或CRM写入能力。
@@ -41,16 +41,20 @@ D365保存事实、业务结果和状态；自研前端与BFF负责交互、权�
 
 ### 1.4 功能清单
 
-| 功能 | 页面行为 | 数据/写入 | 关键边界 |
-|---|---|---|---|
-| 小Cue简报 | 标题“小Cue提醒您，今日需优先…”和描述 | 最近成功生成任务的简报字段 | 无事实不编造，失败保留旧结果 |
-| Magic Cue列表 | 进行中/已完成，每页8条；标题/描述/日期，右上角小赞踩和叠勾 | cue本人记录和当前来源权限 | 历史有效进行中跨日保留，完成只改Cue |
-| 详情 | 关联实体来源和推进建议 | 当前可读CRM及证据引用 | 以上为AI建议，实际的推进方案需由您判断 |
-| 反馈与恢复 | 赞踩互斥可取消；叠勾取消即恢复 | cue反馈和完成字段 | 生成器不可覆盖用户状态 |
-| 发起会话 | 携带事项上下文创建session | 复用会话服务 | Cue底表不存sessionId/租约；系统来源不得污染画像 |
-| 我的待办 | 逾期/今天/本周/以后/已完成；补录草稿、添加、确认、完成撤销 | 现有CRM task，执行人本人 | 日报完成记录功能下架；AI不自行完成 |
-| 日程 | 日/周/月、日期导航、今天、会议详情 | 本人创建且有权限的商务活动 | 最大42天范围；不推断结束时间/空档/会议链接；无会前讨论 |
-| 加载与失败 | 其他模块独立可用，自动重试提示 | generation状态、旧成功简报 | 失败与无候选成功分开 |
+| 模块 | 功能 | 功能描述 | 对应PC端原型编号 | 对应移动端原型编号 |
+|---|---|---|---|---|
+| 工作台 | 简报与提醒列表 | 本人简报、每页8条、进行中/已完成切换，历史有效事项保留 | P12.0、P12.2 | P20.0、P20.3 |
+| 提醒 | 详情与来源 | 标题、合并建议的描述、获准实体来源 | P12.1 | P20.1 |
+| 提醒 | 反馈与完成恢复 | 赞踩互斥可取消，勾选完成/恢复，仅改Cue状态 | P12.0、P12.2 | P20.0、P20.3 |
+| 提醒 | 发起AI会话 | 把事项及获准来源作为系统上下文创建会话，不在Cue表存会话 | P12.3 | P20.2 |
+| 任务状态 | 生成中/空/失败 | 读取后台结果，失败保留旧内容并自动重试，无手动生成 | P12.4、P12.5、P12.10 | P20.8、P20.9、P20.10 |
+| 目标待办 | 查询与新增 | 本人任务分组、补录草稿、确认创建、完成/撤销 | P12.6、P12.7 | P20.4、P20.5 |
+| 目标日程 | 日周月会议 | 本人创建且获准的活动，日期切换/详情，不推断时长 | P12.8、P12.8a、P12.8b | P20.6、P20.6a、P20.6b |
+| 后台调度 | 角色分流与逐人执行 | D365按含总裁/Leader/基础角色选择唯一路线，组装本人数据及Cue | —（后台能力，无独立原型） | —（后台能力，无独立原型） |
+| AI Agent | 角色Skill与输出验收 | 三类Skill解析场景，返回最多8条新Cue，系统验权去重后发布 | P12.0（结果呈现，非配置页面） | P20.0（结果呈现，非配置页面） |
+
+编号按第2章实际画板清单；“—”表示没有独立画板，不新增虚构编号。共享页面标明模块归属，后台能力不等同于已有配置界面。
+
 
 ### 1.5 小Cue定时任务AI架构及角色Skill设计
 
@@ -179,37 +183,9 @@ actionFingerprint只允许使用数据集内已存在且可核验的引用；系
 | P20.6b | P20.6b 目标日程 · 日历 | zLwjK | [P20.6b.html](P20.6b.html) |
 
 
-### 2.1 逐页面功能、数据与验收对应
+### 2.1 原型与功能对应说明
 
-| 原型编号/名称 | 角色 | 数据来源 | 行为与验收 |
-|---|---|---|---|
-| P10.16 普通对话 · 左侧历史气泡与右侧新对话 | 当前用户 | 会话消息及获准商机、客户 | 会话归属与来源校验；普通会话不自动绑定商机 |
-| P12.0 首页工作台 · 小Cue与Magic Cue（已实现） | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P12.1 关键提醒详情 · 描述、信息来源与推进建议 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P12.2 Magic Cue · 已完成与取消勾选 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P12.3 提醒发起项目会话 · 关联商机与AI分析 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P12.4 首次生成 · 提醒整理中与目标可用 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P12.5 生成失败 · 保留结果与自动重试 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P12.6 目标 · 待办分组与完成撤销 | 当前用户 | CRM task及商机关联 | 确认创建、本人完成/恢复；请求幂等，不写日报 |
-| P12.7 添加待办 · 关联对象与确认创建 | 当前用户 | CRM task及商机关联 | 确认创建、本人完成/恢复；请求幂等，不写日报 |
-| P12.8 目标日程 · 月历 | 当前用户 | 本人创建且可访问的CRM活动 | my-schedule日期范围；北京日周月、不编造时长 |
-| P20.0 小Cue首页 · 八项提醒与五项底部导航 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P20.1 提醒详情 · 标题描述、实体来源与推进建议 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P20.2 从提醒发起会话 · 携带事项与项目上下文 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P20.3 已完成提醒 · 取消勾选恢复 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P20.4 目标 · 待办分组与完成撤销 | 当前用户 | CRM task及商机关联 | 确认创建、本人完成/恢复；请求幂等，不写日报 |
-| P20.5 添加待办 · 关联对象与确认创建 | 当前用户 | CRM task及商机关联 | 确认创建、本人完成/恢复；请求幂等，不写日报 |
-| P20.6 目标日程 · 月历 | 当前用户 | 本人创建且可访问的CRM活动 | my-schedule日期范围；北京日周月、不编造时长 |
-| P20.8 首次生成 · 目标仍可使用 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P20.9 小Cue · 暂无重点事项 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P20.10 生成失败 · 保留提醒与自动重试 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P21.15 普通对话 · 统一输入框、历史与新对话 | 当前用户 | 会话消息及获准商机、客户 | 会话归属与来源校验；普通会话不自动绑定商机 |
-| P12.10 小Cue · 暂无重点事项 | 对应销售/SPP Leader/执行总裁 | cue、generation及获准源事实 | 进行中/完成/反馈/来源/自动重试，禁止手动刷新 |
-| P10.21 推进建议 · 添加项目待办并确认 | 当前用户 | CRM task及商机关联 | 确认创建、本人完成/恢复；请求幂等，不写日报 |
-| P12.8a 目标日程 · 周历 | 当前用户 | 本人创建且可访问的CRM活动 | my-schedule日期范围；北京日周月、不编造时长 |
-| P12.8b 目标日程 · 日历 | 当前用户 | 本人创建且可访问的CRM活动 | my-schedule日期范围；北京日周月、不编造时长 |
-| P20.6a 目标日程 · 周历 | 当前用户 | 本人创建且可访问的CRM活动 | my-schedule日期范围；北京日周月、不编造时长 |
-| P20.6b 目标日程 · 日历 | 当前用户 | 本人创建且可访问的CRM活动 | my-schedule日期范围；北京日周月、不编造时长 |
+第1.4节是唯一功能/PC/移动编号对照表；第2章保留逐页原名、画板ID与HTML链接，作为原型文件索引，不另维护一套重复功能分类。
 
 ## 3. 角色与安全模型
 
@@ -357,17 +333,43 @@ JSON引用不提供Lookup完整性或权限继承。任何详情/会话读取都
 
 用户1:N提醒和每日生成；每日生成任务与提醒不建立Lookup关系。提醒ownerid就是接收人。R02缺口直接从当日CRM快照计算，不建立独立观察关系。任务和会议复用CRM，Cue完成不等于任务完成；会话服务保存上下文，Cue不回写会话引用。
 
-## 7. 前端接口清单
+## 7. 按模块划分的D365接口清单
 
-| 当前接口 | 参数/结果 | D365行为 |
-|---|---|---|
-| GET /api/home-workbench | 简报、提醒、日任务状态及本人聚合 | 只读最近成功结果；漏跑由D365后台补漏 |
-| GET /api/magic-cues；GET .../:id | status/page→8条及详情 | 按owner+权限过滤，来源撤权隐藏含敏感原文整卡 |
-| PATCH /magic-cues/:id | status、feedback白名单 | 只更新用户字段及ETag |
-| POST /magic-cues/:id/conversation | 请求键、事项→session/run | 会话服务保存上下文，Cue不存会话信息 |
-| GET /workbench-generations | 当日任务状态 | 只返回安全投影；不提供用户强制生成POST |
-| /my-goals/tasks、/my-tasks、/my-tasks/capture | 分组、草稿、确认创建、状态恢复 | 复用task；校验本人/关联实体/防重复 |
-| GET /my-schedule | date/end，最多42个自然日 | 本人创建+获准活动，UTC区间查询、北京日归类 |
+### 7.1 接口边界与通用契约
+
+下表为目标D365接入需要开发/适配的契约，统一以自研BFF/API对外，内部经Dataverse Web API或Custom API操作第4章实体；不是声称当前Mock已实现同名路径。实体逻辑名见第4章，EntitySetName从租户元数据取得，不猜复数。CRM定制活动、进展及SPP实际字段由实施方映射。
+
+- 外部接口认证为当前用户Entra令牌；内部接口使用获准调度/Agent应用身份，但数据用户和范围由持久任务或会话确定，禁止客户端任意代理userId。
+- ID为GUID；时间戳为ISO8601 UTC，业务日期为北京YYYY-MM-DD；分页使用不透明continuationToken，不把offset当Dataverse分页语义。
+- 返回JSON统一{data,requestId}，分页data={items,nextToken}；异步202返回运行/任务ID，业务终态必须可查询。表中列出data内部业务字段。空列表不等于查询失败。
+- 写入携带requestId；已有记录更新使用If-Match ETag，首次创建使用唯一键及expectedAbsent语义。相同请求键参数不同应拒绝；服务端白名单检查，不接受整包任意字段写入。
+- 错误统一{error:{code,message,retryable,fieldErrors?},requestId}；400参数、401未认证、403越权、404不可用资源、409业务版本/幂等冲突、412底层ETag不匹配、429限流、5xx服务异常。BFF可将412规范化为业务409，须保持一致；用户端错误脱敏。
+- 只读查询通常无需Custom API。跨实体最终提交、确认创建、知识发布及Cue发布由受控事务实现；MPT不经模型自动评定，CRM任务不经定时Agent自动写入。
+
+### 7.2 模块接口与实体输入输出
+
+| 模块 | 接口（建议） | 关联实体/能力 | 入参规则 | 出参规则（data） | 实现与业务校验 |
+|---|---|---|---|---|---|
+| 工作台 | GET /api/esspilot/me/workbench | cuegeneration、cue；task/活动只读 | 无需userId；北京时间业务日由服务端确定 | briefing,title/description,generationStatus,cuePage；必要时间和安全错误摘要 | 只读缓存；不由前台触发生成，无快照/内部错误泄露 |
+| 提醒 | GET /api/esspilot/me/cues；GET /cues/{id} | catl_esspilot_cue、当前来源实体 | status=in_progress/completed；pageSize=8；nextToken；id GUID | items[{id,title,description,createdAt,status,feedback,etag}],nextToken；详情附获准sourceRefs | owner本人、Active且来源可读；createdon降序+GUID稳定排序；失效含敏感原文整卡暂隐藏 |
+| 提醒 | PATCH /api/esspilot/cues/{id}/state | cue仅用户状态列 | requestId,If-Match；completionStatus或feedback=none/like/dislike，白名单 | id,completionStatus,completedAt,feedback,etag | 本人权限；完成恢复不改CRM task；不能借恢复激活失效事实 |
+| 提醒会话 | POST /api/esspilot/cues/{id}/sessions | cue只读；复用E01/E02会话服务 | requestId,cueId；用户由令牌确定，初始委托由服务端生成 | 202:{sessionId,runId,status}；失败safeError | 每次主动点击新请求创建session，同次重试幂等；Cue不回写session引用；origin=ai_generated |
+| 目标待办 | GET /api/esspilot/me/tasks；POST /tasks/prepare；POST /tasks/confirm | CRM task；复用领航员待办接口 | GET group/page；prepare scope与标题/描述/日期/优先级；confirm草稿token/version/requestId | 分组分页；待确认草稿；确认后taskId/status/etag | 只创建本人任务；不另建Cue待办表，标题不得直接作为去重唯一依据 |
+| 目标待办 | PATCH /api/esspilot/tasks/{id}/status | CRM task | requestId,If-Match,status=completed/pending | taskId,status,etag,updatedAt | 本人且可访问；与提醒完成互不联动，真实状态映射由CRM实施方确定 |
+| 目标日程 | GET /api/esspilot/me/schedule；GET /schedule/{id} | 伙伴活动表或具体活动类型 | date/end 北京日期，闭区间≤42天；活动ID | date,end,items[{id,title,scheduledAt,relatedRef}]；详情只返回真实字段 | 本人创建且有权限；排除取消/关闭，按开始排序；无结束时间不编造 |
+| 角色调度 | POST /internal/esspilot/cue-batches | systemuser、角色关系、SPP；cuegeneration | 仅D365调度应用身份；requestId,businessDate,ruleVersion,scenarioConfigVersion | 202:{batchRef,acceptedCount,skippedCount}；单用户任务分别查询 | 后台08:00触发；角色含总裁优先，再精确Leader，再基础角色；不允许前端强制生成 |
+| 逐人执行 | POST /internal/esspilot/cue-generations/acquire；GET .../{id}/dataset | cuegeneration；CRM、E03/E04/E14、本人cue | 内部任务引用、租约token；数据分类白名单与分页token | acquire:{generationId,leaseToken,leaseUntil,route}；dataset:{snapshotRefs,sourceRefs,nextToken,completeness,existingCueKeys} | 用户由持久任务解析，非任意userId代理；管理路线不读取下属私有画像或Cue；数据读全后才判无记录 |
+| AI Agent | POST /internal/esspilot/cue-generations/{id}/invoke | cuegeneration快照；三类角色Skill | leaseToken,requestId,受信datasetRefs,maxNewItems=8；route由任务确定 | 202 agentRunRef；结果为1.5定义的cues/briefing/fewerThanEightReason | 按安全角色选择单一Skill；只读工具；模型不得变更身份、范围或CRM记录 |
+| 校验发布 | POST /internal/esspilot/cue-generations/{id}/publish | cue、cuegeneration；来源再校验 | leaseToken,requestId,agentRunRef,候选JSON；需匹配任务配置/快照版本 | {generationId,publishedCueIds,rejectedItems,newCount,completedAt}；无候选newCount=0合法 | Custom API事务；系统计算稳定key并历史查重，最多8条；初始化7字段，不覆盖用户状态、不恢复旧完成项 |
+| 运行状态 | GET /api/esspilot/me/cue-generation；POST /internal/.../{id}/failure | cuegeneration | 前端GET无userId；内部failure带leaseToken,safeErrorCode,retryable | 前端:{status,attempts,nextRetryAt,briefingAvailable}；内部:{nextAttemptAt,terminal} | 失败重试1/5/15分钟总计4次；成功发布与失败分开；快照不直接返回前端 |
+
+### 7.3 Skill与接口对应
+
+Agent的search调用只读查询适配层；create/update只调用已授权的受控写接口，不直接拼接任意Dataverse请求。前端表单、Agent工具和后台任务复用同一权限、字段白名单、幂等与版本服务。模型返回的实体引用在执行前重新验证。
+
+### 7.4 接口与原型验收
+
+按1.4逐模块联调：页面加载对应只读接口，点击保存/确认对应写接口，逐项核验入参/返回、无权限、空数据、重复请求、版本冲突和失败保留输入。后台接口无独立原型时以任务状态、数据回执和用户结果页面验收，不补造管理画板。此轮只更新设计契约，不新增运行接口或修改导出的静态HTML。
 
 ## 8. D365 Custom API建议
 
