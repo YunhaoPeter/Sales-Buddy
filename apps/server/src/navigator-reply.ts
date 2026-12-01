@@ -1,8 +1,10 @@
 /** Current-turn intent only. Project gaps, previous replies and knowledge cannot request resources. */
 export function requestsInternalResources(question:string){
  return question.split(/[，。；;！!\n]/).some(part=>{
-  if(/(?:不要|不用|无需|不需要|不必|先不|暂不|别|不是问).{0,16}(?:资源|内部支持|协调|专家|人员|PM|PD)/i.test(part))return false;
+  if(/(?:不要|不用|无需|不需要|不必|先不|暂不|别|不是问).{0,16}(?:资源|内部支持|协调|专家|人员|联系人|卡片|PM|PD)/i.test(part))return false;
   if(/客户(?:的)?内部|客户(?:有|的).*资源/.test(part)&&!/(?:我方|我司|我们|集团|公司内部)/.test(part))return false;
+  if(/客户(?:侧|的)?联系人|客户.*联系.*卡片/.test(part))return false;
+  if(/(?:联系人|联系人的|资源|COME3\.0).{0,12}(?:卡片|联系卡)|(?:卡片).{0,12}(?:联系人|工号|COME)/i.test(part)&&/(?:给我|展示|看看|看一下|看下|显示|发|提供|怎么|为什么|为何|没有|需要|请|卡片)/.test(part))return true;
   const target=/(?:内部|我方|我司|我们|公司|集团).{0,16}(?:资源|支持|协调|人|专家)|(?:资源).{0,12}(?:支持|归口|联系人|申请|联系|找谁)|(?:PM|PD|项目经理|解决方案工程师|售前|并网专家|财务部门).{0,16}(?:支持|协助|协调|介入)|(?:找|请|协调|申请).{0,12}(?:PM|PD|项目经理|解决方案工程师|售前|并网专家|财务部门)/i.test(part);
   return target&&/(?:如何|怎么|怎样|哪些|哪个|有什么|谁|能否|可否|是否可以|帮我|请|需要|申请|协调|调动|安排|推荐|支持[？?]|求助)|\b(?:need|request|help|support|which|who|how)\b/i.test(part);
  })||/\b(?:need|request|find|which|who|how|help)\b.{0,60}\b(?:internal (?:resources?|support|experts?)|presales support|solution engineers?)\b/i.test(question)&&! /\b(?:no|without|do not|don't)\b.{0,25}\b(?:internal|resources?|support)\b/i.test(question);
