@@ -7,189 +7,189 @@
       "name": "P10.16 普通对话 · 左侧历史气泡与右侧新对话",
       "width": 1440,
       "height": 1000,
-      "file": "P10.16.html"
+      "file": "原型页面/P10.16.html"
     },
     {
       "id": "vHrt1",
       "name": "P12.0 首页工作台 · 小Cue与Magic Cue（已实现）",
       "width": 1440,
       "height": 1000,
-      "file": "P12.0.html"
+      "file": "原型页面/P12.0.html"
     },
     {
       "id": "VE2Pe",
       "name": "P12.1 关键提醒详情 · 描述、信息来源与推进建议",
       "width": 1440,
       "height": 1000,
-      "file": "P12.1.html"
+      "file": "原型页面/P12.1.html"
     },
     {
       "id": "ZBDNR",
       "name": "P12.2 Magic Cue · 已完成与取消勾选",
       "width": 1440,
       "height": 1000,
-      "file": "P12.2.html"
+      "file": "原型页面/P12.2.html"
     },
     {
       "id": "Wvee0",
       "name": "P12.3 提醒发起项目会话 · 关联商机与AI分析",
       "width": 1440,
       "height": 1000,
-      "file": "P12.3.html"
+      "file": "原型页面/P12.3.html"
     },
     {
       "id": "eNo48",
       "name": "P12.4 首次生成 · 提醒整理中与目标可用",
       "width": 1440,
       "height": 1000,
-      "file": "P12.4.html"
+      "file": "原型页面/P12.4.html"
     },
     {
       "id": "sQEBn",
       "name": "P12.5 生成失败 · 保留结果与自动重试",
       "width": 1440,
       "height": 1000,
-      "file": "P12.5.html"
+      "file": "原型页面/P12.5.html"
     },
     {
       "id": "GMWgv",
       "name": "P12.6 目标 · 待办分组与完成撤销",
       "width": 1440,
       "height": 1000,
-      "file": "P12.6.html"
+      "file": "原型页面/P12.6.html"
     },
     {
       "id": "woamh",
       "name": "P12.7 添加待办 · 关联对象与确认创建",
       "width": 1440,
       "height": 1000,
-      "file": "P12.7.html"
+      "file": "原型页面/P12.7.html"
     },
     {
       "id": "X9WR1w",
       "name": "P12.8 目标日程 · 月历",
       "width": 1440,
       "height": 1000,
-      "file": "P12.8.html"
+      "file": "原型页面/P12.8.html"
     },
     {
       "id": "QEXJq",
       "name": "P20.0 小Cue首页 · 八项提醒与五项底部导航",
       "width": 390,
       "height": 2350,
-      "file": "P20.0.html"
+      "file": "原型页面/P20.0.html"
     },
     {
       "id": "kxvwO",
       "name": "P20.1 提醒详情 · 标题描述、实体来源与推进建议",
       "width": 390,
       "height": 844,
-      "file": "P20.1.html"
+      "file": "原型页面/P20.1.html"
     },
     {
       "id": "t1N2AP",
       "name": "P20.2 从提醒发起会话 · 携带事项与项目上下文",
       "width": 390,
       "height": 844,
-      "file": "P20.2.html"
+      "file": "原型页面/P20.2.html"
     },
     {
       "id": "iY4mm",
       "name": "P20.3 已完成提醒 · 取消勾选恢复",
       "width": 390,
       "height": 844,
-      "file": "P20.3.html"
+      "file": "原型页面/P20.3.html"
     },
     {
       "id": "G1SK7",
       "name": "P20.4 目标 · 待办分组与完成撤销",
       "width": 390,
       "height": 844,
-      "file": "P20.4.html"
+      "file": "原型页面/P20.4.html"
     },
     {
       "id": "GSI4O",
       "name": "P20.5 添加待办 · 关联对象与确认创建",
       "width": 390,
       "height": 844,
-      "file": "P20.5.html"
+      "file": "原型页面/P20.5.html"
     },
     {
       "id": "Xj6nQ",
       "name": "P20.6 目标日程 · 月历",
       "width": 390,
       "height": 1000,
-      "file": "P20.6.html"
+      "file": "原型页面/P20.6.html"
     },
     {
       "id": "xgXwW",
       "name": "P20.8 首次生成 · 目标仍可使用",
       "width": 390,
       "height": 844,
-      "file": "P20.8.html"
+      "file": "原型页面/P20.8.html"
     },
     {
       "id": "RNsEe",
       "name": "P20.9 小Cue · 暂无重点事项",
       "width": 390,
       "height": 844,
-      "file": "P20.9.html"
+      "file": "原型页面/P20.9.html"
     },
     {
       "id": "kuvEA",
       "name": "P20.10 生成失败 · 保留提醒与自动重试",
       "width": 390,
       "height": 844,
-      "file": "P20.10.html"
+      "file": "原型页面/P20.10.html"
     },
     {
       "id": "ieQEV",
       "name": "P21.15 普通对话 · 统一输入框、历史与新对话",
       "width": 390,
       "height": 844,
-      "file": "P21.15.html"
+      "file": "原型页面/P21.15.html"
     },
     {
       "id": "Ax0zn",
       "name": "P12.10 小Cue · 暂无重点事项",
       "width": 1440,
       "height": 1000,
-      "file": "P12.10.html"
+      "file": "原型页面/P12.10.html"
     },
     {
       "id": "XJ3hi",
       "name": "P10.21 推进建议 · 添加项目待办并确认",
       "width": 1440,
       "height": 1000,
-      "file": "P10.21.html"
+      "file": "原型页面/P10.21.html"
     },
     {
       "id": "f7ZlT",
       "name": "P12.8a 目标日程 · 周历",
       "width": 1440,
       "height": 1000,
-      "file": "P12.8a.html"
+      "file": "原型页面/P12.8a.html"
     },
     {
       "id": "BDqqg",
       "name": "P12.8b 目标日程 · 日历",
       "width": 1440,
       "height": 1000,
-      "file": "P12.8b.html"
+      "file": "原型页面/P12.8b.html"
     },
     {
       "id": "up3ig",
       "name": "P20.6a 目标日程 · 周历",
       "width": 390,
       "height": 1000,
-      "file": "P20.6a.html"
+      "file": "原型页面/P20.6a.html"
     },
     {
       "id": "zLwjK",
       "name": "P20.6b 目标日程 · 日历",
       "width": 390,
       "height": 1000,
-      "file": "P20.6b.html"
+      "file": "原型页面/P20.6b.html"
     }
   ]
 }

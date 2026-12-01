@@ -291853,11 +291853,39 @@
                           "width": "fill_container",
                           "height": "fill_container",
                           "layout": "vertical",
+                          "gap": 20,
                           "padding": [
                             25,
                             0
                           ],
+                          "alignItems": "center",
                           "children": [
+                            {
+                              "type": "frame",
+                              "id": "gdFbq",
+                              "name": "新对话中央开始评估",
+                              "width": 220,
+                              "height": 48,
+                              "fill": "#5268F4",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "o0ZVX",
+                                  "name": "开始评估",
+                                  "fill": "#FFFFFF",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "开始评估",
+                                  "textAlign": "center",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
                             {
                               "type": "frame",
                               "id": "i77Hg",
@@ -293028,35 +293056,6 @@
                   ]
                 }
               ]
-            }
-          ]
-        },
-        {
-          "type": "frame",
-          "id": "gdFbq",
-          "layoutPosition": "absolute",
-          "x": 560,
-          "y": 440,
-          "name": "新对话中央开始评估",
-          "width": 240,
-          "height": 54,
-          "fill": "#5268F4",
-          "cornerRadius": 12,
-          "justifyContent": "center",
-          "alignItems": "center",
-          "children": [
-            {
-              "type": "text",
-              "id": "o0ZVX",
-              "name": "开始评估",
-              "fill": "#FFFFFF",
-              "textGrowth": "fixed-width",
-              "width": "fill_container",
-              "content": "开始评估",
-              "textAlign": "center",
-              "fontFamily": "Inter",
-              "fontSize": 16,
-              "fontWeight": "normal"
             }
           ]
         }
