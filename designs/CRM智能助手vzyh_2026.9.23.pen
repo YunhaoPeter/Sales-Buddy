@@ -457358,65 +457358,94 @@
                               "fontWeight": "normal"
                             },
                             {
-                              "type": "text",
-                              "id": "om9cg",
-                              "name": "推进建议标题",
-                              "fill": "#263F61",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "推进建议（待办）",
-                              "lineHeight": 1.65,
-                              "fontFamily": "Noto Sans SC",
-                              "fontSize": 15,
-                              "fontWeight": "normal"
-                            },
-                            {
                               "type": "frame",
-                              "id": "dVtqI",
-                              "name": "取得负荷与电价数据",
+                              "id": "mrv4D",
+                              "name": "AI回复内资源联系人卡片",
                               "width": "fill_container",
-                              "stroke": "#E9EEF6",
-                              "strokeWidth": {
-                                "bottom": 1
-                              },
                               "gap": 12,
-                              "padding": [
-                                8,
-                                0
-                              ],
-                              "alignItems": "center",
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "nacDj",
-                                  "name": "行动与产出",
+                                  "id": "js7Xf",
+                                  "name": "技术方案支持",
                                   "width": "fill_container",
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 12,
+                                  "stroke": "#E2EAF4",
+                                  "strokeWidth": 1,
                                   "layout": "vertical",
-                                  "gap": 3,
+                                  "gap": 10,
+                                  "padding": 14,
                                   "children": [
                                     {
                                       "type": "text",
-                                      "id": "wwbpu",
-                                      "name": "行动标题",
-                                      "fill": "#2D4668",
+                                      "id": "wSOHx",
+                                      "name": "技术方案支持",
+                                      "fill": "#294460",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "确认PD技术支持归口",
-                                      "lineHeight": 1.65,
-                                      "fontFamily": "Noto Sans SC",
-                                      "fontSize": 13,
+                                      "content": "技术方案支持",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
                                       "fontWeight": "normal"
                                     },
                                     {
                                       "type": "text",
-                                      "id": "yI3eO",
-                                      "name": "行动说明",
-                                      "fill": "#475976",
+                                      "id": "iNzAu",
+                                      "name": "演示联系人",
+                                      "fill": "#8A9CB5",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "向直属负责人提交负荷、电价和运行目标，明确容量校核的输入与产出。",
-                                      "lineHeight": 1.65,
-                                      "fontFamily": "Noto Sans SC",
+                                      "content": "演示联系人",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "b4w47",
+                                      "name": "付涛 · 60139635",
+                                      "fill": "#294460",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "付涛 · 60139635",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "e1URB",
+                                      "name": "联系渠道：COME3.0",
+                                      "fill": "#6D86A8",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "联系渠道：COME3.0",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Elt3l",
+                                      "name": "打开COME3.0对话（样例）",
+                                      "fill": "#356FE2",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "打开COME3.0对话（样例）",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ilnNA",
+                                      "name": "使用前提：明确问题、准备资料，并确认支持归口。",
+                                      "fill": "#8A9CB5",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "使用前提：明确问题、准备资料，并确认支持归口。",
+                                      "fontFamily": "Inter",
                                       "fontSize": 12,
                                       "fontWeight": "normal"
                                     }
@@ -457424,195 +457453,92 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "DrEX5",
-                                  "name": "添加待办",
-                                  "fill": "#EDF6F1",
-                                  "cornerRadius": 6,
-                                  "padding": [
-                                    6,
-                                    10
-                                  ],
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "r6hA0",
-                                      "name": "添加待办文字",
-                                      "fill": "#338564",
-                                      "content": "＋ 添加待办",
-                                      "fontFamily": "Noto Sans SC",
-                                      "fontSize": 11,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "eE6Xx",
-                              "name": "确认采购主体与评审节点",
-                              "width": "fill_container",
-                              "stroke": "#E9EEF6",
-                              "strokeWidth": {
-                                "bottom": 1
-                              },
-                              "gap": 12,
-                              "padding": [
-                                8,
-                                0
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "TlHSn",
-                                  "name": "行动与产出",
+                                  "id": "TMGLM",
+                                  "name": "项目实施支持",
                                   "width": "fill_container",
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 12,
+                                  "stroke": "#E2EAF4",
+                                  "strokeWidth": 1,
                                   "layout": "vertical",
-                                  "gap": 3,
+                                  "gap": 10,
+                                  "padding": 14,
                                   "children": [
                                     {
                                       "type": "text",
-                                      "id": "sNnV3",
-                                      "name": "行动标题",
-                                      "fill": "#2D4668",
+                                      "id": "lpIob",
+                                      "name": "项目实施支持",
+                                      "fill": "#294460",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "整理接入专业问题",
-                                      "lineHeight": 1.65,
-                                      "fontFamily": "Noto Sans SC",
-                                      "fontSize": 13,
+                                      "content": "项目实施支持",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
                                       "fontWeight": "normal"
                                     },
                                     {
                                       "type": "text",
-                                      "id": "ffN0I",
-                                      "name": "行动说明",
-                                      "fill": "#475976",
+                                      "id": "dpu39",
+                                      "name": "演示联系人",
+                                      "fill": "#8A9CB5",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "汇总客户已有资料，按实际渠道申请专业意见，取得需进一步核实的事项。",
-                                      "lineHeight": 1.65,
-                                      "fontFamily": "Noto Sans SC",
-                                      "fontSize": 12,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "Cg1sF",
-                                  "name": "添加待办",
-                                  "fill": "#EDF6F1",
-                                  "cornerRadius": 6,
-                                  "padding": [
-                                    6,
-                                    10
-                                  ],
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "X4W2Ei",
-                                      "name": "添加待办文字",
-                                      "fill": "#338564",
-                                      "content": "＋ 添加待办",
-                                      "fontFamily": "Noto Sans SC",
+                                      "content": "演示联系人",
+                                      "fontFamily": "Inter",
                                       "fontSize": 11,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "s8aSO",
-                              "name": "明确下一次客户澄清安排",
-                              "width": "fill_container",
-                              "stroke": "#E9EEF6",
-                              "strokeWidth": {
-                                "bottom": 1
-                              },
-                              "gap": 12,
-                              "padding": [
-                                8,
-                                0
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "sSME2",
-                                  "name": "行动与产出",
-                                  "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 3,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "ik7dW",
-                                      "name": "行动标题",
-                                      "fill": "#2D4668",
-                                      "textGrowth": "fixed-width",
-                                      "width": "fill_container",
-                                      "content": "核实PM协作范围",
-                                      "lineHeight": 1.65,
-                                      "fontFamily": "Noto Sans SC",
-                                      "fontSize": 13,
                                       "fontWeight": "normal"
                                     },
                                     {
                                       "type": "text",
-                                      "id": "igfsQ",
-                                      "name": "行动说明",
-                                      "fill": "#475976",
+                                      "id": "C2pCew",
+                                      "name": "张云昊 · 60269059",
+                                      "fill": "#294460",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "需要实施边界支持时，确认PM职责与关键依赖；人员及排期待确认。",
-                                      "lineHeight": 1.65,
-                                      "fontFamily": "Noto Sans SC",
-                                      "fontSize": 12,
+                                      "content": "张云昊 · 60269059",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
                                       "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "zo6Zd",
-                                  "name": "添加待办",
-                                  "fill": "#EDF6F1",
-                                  "cornerRadius": 6,
-                                  "padding": [
-                                    6,
-                                    10
-                                  ],
-                                  "children": [
+                                    },
                                     {
                                       "type": "text",
-                                      "id": "VOXIq",
-                                      "name": "添加待办文字",
-                                      "fill": "#338564",
-                                      "content": "＋ 添加待办",
-                                      "fontFamily": "Noto Sans SC",
-                                      "fontSize": 11,
+                                      "id": "c9LvB",
+                                      "name": "联系渠道：邮箱",
+                                      "fill": "#6D86A8",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "联系渠道：邮箱",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "f3F7M",
+                                      "name": "zhang.yunhao.demo@catl.com",
+                                      "fill": "#294460",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "zhang.yunhao.demo@catl.com",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "aHCrK",
+                                      "name": "使用前提：明确问题、准备资料，并确认支持归口。",
+                                      "fill": "#8A9CB5",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "使用前提：明确问题、准备资料，并确认支持归口。",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
                                       "fontWeight": "normal"
                                     }
                                   ]
                                 }
                               ]
-                            },
-                            {
-                              "type": "text",
-                              "id": "ohNkd",
-                              "name": "关键事实追问",
-                              "fill": "#3F6192",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "先确认：当前最需要支持的是技术方案校核，还是接入条件澄清？",
-                              "lineHeight": 1.65,
-                              "fontFamily": "Noto Sans SC",
-                              "fontSize": 13,
-                              "fontWeight": "normal"
                             },
                             {
                               "type": "text",
@@ -457871,188 +457797,37 @@
                         {
                           "type": "text",
                           "id": "c6XfaO",
-                          "name": "可协调资源",
+                          "name": "当前商机",
                           "fill": "#294460",
                           "textGrowth": "fixed-width",
                           "width": "fill_container",
-                          "content": "可协调资源",
+                          "content": "当前商机",
                           "fontFamily": "Inter",
                           "fontSize": 18,
                           "fontWeight": "normal"
                         },
                         {
-                          "type": "frame",
-                          "id": "js7Xf",
-                          "name": "技术方案支持",
+                          "type": "text",
+                          "id": "Y5NWi",
+                          "name": "项目阶段概要",
+                          "fill": "#475976",
+                          "textGrowth": "fixed-width",
                           "width": "fill_container",
-                          "fill": "#FFFFFF",
-                          "cornerRadius": 12,
-                          "stroke": "#E2EAF4",
-                          "strokeWidth": 1,
-                          "layout": "vertical",
-                          "gap": 10,
-                          "padding": 14,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "wSOHx",
-                              "name": "技术方案支持",
-                              "fill": "#294460",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "技术方案支持",
-                              "fontFamily": "Inter",
-                              "fontSize": 16,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "iNzAu",
-                              "name": "演示联系人",
-                              "fill": "#8A9CB5",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "演示联系人",
-                              "fontFamily": "Inter",
-                              "fontSize": 11,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "b4w47",
-                              "name": "付涛 · 60139635",
-                              "fill": "#294460",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "付涛 · 60139635",
-                              "fontFamily": "Inter",
-                              "fontSize": 14,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "e1URB",
-                              "name": "联系渠道：COME3.0",
-                              "fill": "#6D86A8",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "联系渠道：COME3.0",
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "Elt3l",
-                              "name": "打开COME3.0对话（样例）",
-                              "fill": "#356FE2",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "打开COME3.0对话（样例）",
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "ilnNA",
-                              "name": "使用前提：明确问题、准备资料，并确认支持归口。",
-                              "fill": "#8A9CB5",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "使用前提：明确问题、准备资料，并确认支持归口。",
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            }
-                          ]
+                          "content": "S2 · 需求确认\nM1 · P1 · T1",
+                          "lineHeight": 1.8,
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
                         },
                         {
-                          "type": "frame",
-                          "id": "TMGLM",
-                          "name": "项目实施支持",
-                          "width": "fill_container",
-                          "fill": "#FFFFFF",
-                          "cornerRadius": 12,
-                          "stroke": "#E2EAF4",
-                          "strokeWidth": 1,
-                          "layout": "vertical",
-                          "gap": 10,
-                          "padding": 14,
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "lpIob",
-                              "name": "项目实施支持",
-                              "fill": "#294460",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "项目实施支持",
-                              "fontFamily": "Inter",
-                              "fontSize": 16,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "dpu39",
-                              "name": "演示联系人",
-                              "fill": "#8A9CB5",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "演示联系人",
-                              "fontFamily": "Inter",
-                              "fontSize": 11,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "C2pCew",
-                              "name": "张云昊 · 60269059",
-                              "fill": "#294460",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "张云昊 · 60269059",
-                              "fontFamily": "Inter",
-                              "fontSize": 14,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "c9LvB",
-                              "name": "联系渠道：邮箱",
-                              "fill": "#6D86A8",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "联系渠道：邮箱",
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "f3F7M",
-                              "name": "zhang.yunhao.demo@catl.com",
-                              "fill": "#294460",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "zhang.yunhao.demo@catl.com",
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "aHCrK",
-                              "name": "使用前提：明确问题、准备资料，并确认支持归口。",
-                              "fill": "#8A9CB5",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "使用前提：明确问题、准备资料，并确认支持归口。",
-                              "fontFamily": "Inter",
-                              "fontSize": 12,
-                              "fontWeight": "normal"
-                            }
-                          ]
+                          "type": "text",
+                          "id": "U0ht9",
+                          "name": "查看阶段详情入口",
+                          "fill": "#356FE2",
+                          "content": "查看阶段详情 →",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
                         }
                       ]
                     }
@@ -477022,14 +476797,14 @@
       "id": "VOohF",
       "x": 24774,
       "y": 43405,
-      "name": "P21.25 可协调资源 · COME样例与邮箱",
+      "name": "P21.25 商机会话 · 回复内资源联系人卡片",
       "clip": true,
       "width": 390,
       "height": 1000,
       "fill": "#F7F9FD",
       "layout": "vertical",
-      "gap": 24,
-      "padding": 24,
+      "gap": 14,
+      "padding": 16,
       "children": [
         {
           "type": "text",
@@ -477050,9 +476825,9 @@
           "fill": "#294460",
           "textGrowth": "fixed-width",
           "width": "fill_container",
-          "content": "可协调资源",
+          "content": "赢单领航员",
           "fontFamily": "Inter",
-          "fontSize": 24,
+          "fontSize": 18,
           "fontWeight": "normal"
         },
         {
@@ -477062,93 +476837,257 @@
           "fill": "#6D86A8",
           "textGrowth": "fixed-width",
           "width": "fill_container",
-          "content": "[演示] Dubai Jebel Ali厂区储能",
+          "content": "[演示] Dubai Jebel Ali厂区储能\nS2 · M1 · P1 · T1",
+          "lineHeight": 1.7,
           "fontFamily": "Inter",
-          "fontSize": 14,
+          "fontSize": 12,
           "fontWeight": "normal"
         },
         {
           "type": "frame",
-          "id": "P4eC9t",
-          "name": "技术方案支持",
+          "id": "Nnads",
+          "name": "用户消息",
           "width": "fill_container",
-          "fill": "#FFFFFF",
+          "fill": "#EEF4FF",
           "cornerRadius": 12,
-          "stroke": "#E2EAF4",
-          "strokeWidth": 1,
           "layout": "vertical",
-          "gap": 10,
-          "padding": 14,
+          "padding": 12,
           "children": [
             {
               "type": "text",
-              "id": "Nl9AF",
+              "id": "cJFWW",
+              "name": "查看资源请求",
+              "fill": "#294460",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "需要内部资源支持，请给我联系人卡片。",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Hqlmf",
+          "name": "AI回复内资源联系人",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "text",
+              "id": "hBvR7",
+              "name": "AI资源说明",
+              "fill": "#475976",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "可先通过以下联系人确认支持归口。\n演示联系人仅用于体验联系卡片。",
+              "lineHeight": 1.7,
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "P4eC9t",
               "name": "技术方案支持",
-              "fill": "#294460",
-              "textGrowth": "fixed-width",
               "width": "fill_container",
-              "content": "技术方案支持",
-              "fontFamily": "Inter",
-              "fontSize": 16,
-              "fontWeight": "normal"
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": "#E2EAF4",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 14,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Nl9AF",
+                  "name": "技术方案支持",
+                  "fill": "#294460",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "技术方案支持",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "LcPZY",
+                  "name": "演示联系人",
+                  "fill": "#8A9CB5",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "演示联系人",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "rZgei",
+                  "name": "付涛 · 60139635",
+                  "fill": "#294460",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "付涛 · 60139635",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "YadDf",
+                  "name": "联系渠道：COME3.0",
+                  "fill": "#6D86A8",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "联系渠道：COME3.0",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "CUqdk",
+                  "name": "打开COME3.0对话（样例）",
+                  "fill": "#356FE2",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "打开COME3.0对话（样例）",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "GaT2N",
+                  "name": "使用前提：明确问题、准备资料，并确认支持归口。",
+                  "fill": "#8A9CB5",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "使用前提：明确问题、准备资料，并确认支持归口。",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
             },
             {
-              "type": "text",
-              "id": "LcPZY",
-              "name": "演示联系人",
-              "fill": "#8A9CB5",
-              "textGrowth": "fixed-width",
+              "type": "frame",
+              "id": "u0ekz",
+              "name": "项目实施支持",
               "width": "fill_container",
-              "content": "演示联系人",
-              "fontFamily": "Inter",
-              "fontSize": 11,
-              "fontWeight": "normal"
-            },
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": "#E2EAF4",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 14,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Ws2H1",
+                  "name": "项目实施支持",
+                  "fill": "#294460",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "项目实施支持",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "qwbL4",
+                  "name": "演示联系人",
+                  "fill": "#8A9CB5",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "演示联系人",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "iPuLr",
+                  "name": "张云昊 · 60269059",
+                  "fill": "#294460",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "张云昊 · 60269059",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "GEFry",
+                  "name": "联系渠道：邮箱",
+                  "fill": "#6D86A8",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "联系渠道：邮箱",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "h2TFe",
+                  "name": "zhang.yunhao.demo@catl.com",
+                  "fill": "#294460",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "zhang.yunhao.demo@catl.com",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "fCtws",
+                  "name": "使用前提：明确问题、准备资料，并确认支持归口。",
+                  "fill": "#8A9CB5",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "使用前提：明确问题、准备资料，并确认支持归口。",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "W4eUn",
+          "name": "输入栏上方画像气泡",
+          "width": "fill_container",
+          "gap": 10,
+          "children": [
             {
               "type": "text",
-              "id": "rZgei",
-              "name": "付涛 · 60139635",
-              "fill": "#294460",
-              "textGrowth": "fixed-width",
-              "width": "fill_container",
-              "content": "付涛 · 60139635",
-              "fontFamily": "Inter",
-              "fontSize": 14,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "YadDf",
-              "name": "联系渠道：COME3.0",
-              "fill": "#6D86A8",
-              "textGrowth": "fixed-width",
-              "width": "fill_container",
-              "content": "联系渠道：COME3.0",
-              "fontFamily": "Inter",
-              "fontSize": 12,
-              "fontWeight": "normal"
-            },
-            {
-              "type": "text",
-              "id": "CUqdk",
-              "name": "打开COME3.0对话（样例）",
+              "id": "CZQi9",
+              "name": "项目画像详情",
               "fill": "#356FE2",
-              "textGrowth": "fixed-width",
-              "width": "fill_container",
-              "content": "打开COME3.0对话（样例）",
-              "fontFamily": "Inter",
+              "content": "项目画像详情",
+              "fontFamily": "Noto Sans SC",
               "fontSize": 12,
               "fontWeight": "normal"
             },
             {
               "type": "text",
-              "id": "GaT2N",
-              "name": "使用前提：明确问题、准备资料，并确认支持归口。",
-              "fill": "#8A9CB5",
-              "textGrowth": "fixed-width",
-              "width": "fill_container",
-              "content": "使用前提：明确问题、准备资料，并确认支持归口。",
-              "fontFamily": "Inter",
+              "id": "oM89y",
+              "name": "MPT画布",
+              "fill": "#356FE2",
+              "content": "MPT画布",
+              "fontFamily": "Noto Sans SC",
               "fontSize": 12,
               "fontWeight": "normal"
             }
@@ -477156,88 +477095,364 @@
         },
         {
           "type": "frame",
-          "id": "u0ekz",
-          "name": "项目实施支持",
+          "id": "n33sQO",
+          "name": "继续对话输入栏",
           "width": "fill_container",
+          "height": 74,
           "fill": "#FFFFFF",
-          "cornerRadius": 12,
-          "stroke": "#E2EAF4",
+          "cornerRadius": 16,
+          "stroke": "#DCE1F2",
           "strokeWidth": 1,
           "layout": "vertical",
-          "gap": 10,
           "padding": 14,
           "children": [
             {
               "type": "text",
-              "id": "Ws2H1",
-              "name": "项目实施支持",
-              "fill": "#294460",
-              "textGrowth": "fixed-width",
-              "width": "fill_container",
-              "content": "项目实施支持",
-              "fontFamily": "Inter",
-              "fontSize": 16,
+              "id": "l3nNE",
+              "name": "输入提示",
+              "fill": "#899AB1",
+              "content": "继续追问，或补充客户反馈…",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
               "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gdohW",
+          "layoutPosition": "absolute",
+          "x": 12,
+          "y": 918,
+          "name": "移动端底部导航",
+          "context": "nav",
+          "width": 366,
+          "fill": "#ffffffed",
+          "cornerRadius": 22,
+          "stroke": "#e1e9f4",
+          "strokeWidth": 1,
+          "strokeAlignment": "inner",
+          "effect": [
+            {
+              "type": "shadow",
+              "shadowType": "outer",
+              "color": "#31527c09",
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "blur": 25
             },
             {
-              "type": "text",
-              "id": "qwbL4",
-              "name": "演示联系人",
-              "fill": "#8A9CB5",
-              "textGrowth": "fixed-width",
+              "type": "background_blur",
+              "radius": 16
+            }
+          ],
+          "padding": [
+            6,
+            4.01,
+            6,
+            4
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "CbuAM",
+              "name": "button",
+              "context": "button",
               "width": "fill_container",
-              "content": "演示联系人",
-              "fontFamily": "Inter",
-              "fontSize": 11,
-              "fontWeight": "normal"
+              "height": 60,
+              "fill": "#eef5ff",
+              "cornerRadius": 15,
+              "layout": "vertical",
+              "gap": 4,
+              "padding": 2,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TJu0L",
+                  "name": "svg",
+                  "context": "MessagesSquare - svg",
+                  "clip": true,
+                  "width": 21,
+                  "height": 21,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "XqUCE",
+                      "x": 1.75,
+                      "y": 1.75,
+                      "geometry": "M10.5 6.125c0 0.9665-0.7835 1.75-1.75 1.75l-5.25 0-3.5 3.5 0-9.625c0-0.9665 0.7835-1.75 1.75-1.75l7 0c0.9665 0 1.75 0.7835 1.75 1.75l0 4.375z m3.5 0l1.75 0c0.9665 0 1.75 0.7835 1.75 1.75l0 9.625-3.5-3.5-5.25 0c-0.9665 0-1.75-0.7835-1.75-1.75l0-0.875",
+                      "width": 17.5,
+                      "height": 17.5,
+                      "stroke": "#2867D4",
+                      "strokeWidth": 1.75,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Qj6FX",
+                  "name": "对话",
+                  "context": "span",
+                  "fill": "#2867d4",
+                  "content": "对话",
+                  "lineHeight": 1.55,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
             },
             {
-              "type": "text",
-              "id": "iPuLr",
-              "name": "张云昊 · 60269059",
-              "fill": "#294460",
-              "textGrowth": "fixed-width",
+              "type": "frame",
+              "id": "iHVIz",
+              "name": "button",
+              "context": "button",
               "width": "fill_container",
-              "content": "张云昊 · 60269059",
-              "fontFamily": "Inter",
-              "fontSize": 14,
-              "fontWeight": "normal"
+              "height": 60,
+              "cornerRadius": 15,
+              "layout": "vertical",
+              "gap": 4,
+              "padding": 2,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "T8Tw2b",
+                  "name": "svg",
+                  "context": "Layers2 - svg",
+                  "clip": true,
+                  "width": 21,
+                  "height": 21,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "N4GOuc",
+                      "x": 1.7439203262329102,
+                      "y": 10.5,
+                      "geometry": "M12.27358 0l4.795 2.73875c0.27415 0.15536 0.44358 0.44614 0.44358 0.76125 0 0.31511-0.16943 0.60588-0.44358 0.76125l-7.4375 4.26125c-0.54145 0.31261-1.20855 0.31261-1.75 0l-7.4375-4.26125c-0.27415-0.15537-0.44358-0.44614-0.44358-0.76125 0-0.31511 0.16943-0.60588 0.44358-0.76125l4.795-2.73875",
+                      "width": 17.512160301208496,
+                      "height": 8.756956100463867,
+                      "stroke": "#91A1B8",
+                      "strokeWidth": 1.75,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    },
+                    {
+                      "type": "path",
+                      "id": "QFuj8",
+                      "x": 1.7439203262329102,
+                      "y": 1.743044376373291,
+                      "geometry": "M9.63108 10.27946c-0.54145 0.31261-1.20855 0.31261-1.75 0l-7.4375-4.26125c-0.27415-0.15537-0.44358-0.44614-0.44358-0.76125 0-0.31511 0.16943-0.60588 0.44358-0.76125l7.4375-4.26125c0.54145-0.31261 1.20855-0.31261 1.75 0l7.4375 4.26125c0.27415 0.15537 0.44358 0.44614 0.44358 0.76125 0 0.31511-0.16943 0.60588-0.44358 0.76125l-7.4375 4.26125z",
+                      "width": 17.512160301208496,
+                      "height": 10.51391077041626,
+                      "stroke": "#91A1B8",
+                      "strokeWidth": 1.75,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "i0ceT",
+                  "name": "客户经营",
+                  "context": "span",
+                  "fill": "#91a1b8",
+                  "content": "客户经营",
+                  "lineHeight": 1.55,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 9,
+                  "fontWeight": "normal"
+                }
+              ]
             },
             {
-              "type": "text",
-              "id": "GEFry",
-              "name": "联系渠道：邮箱",
-              "fill": "#6D86A8",
-              "textGrowth": "fixed-width",
+              "type": "frame",
+              "id": "lzxBI",
+              "name": "button",
+              "context": "button",
               "width": "fill_container",
-              "content": "联系渠道：邮箱",
-              "fontFamily": "Inter",
-              "fontSize": 12,
-              "fontWeight": "normal"
+              "height": 60,
+              "cornerRadius": 15,
+              "layout": "vertical",
+              "gap": 4,
+              "padding": 2,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "MUWiw",
+                  "name": "img",
+                  "context": "img",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/xiao-cue/xiao-cue-v1.png",
+                    "mode": "contain"
+                  },
+                  "width": 32,
+                  "height": 29
+                },
+                {
+                  "type": "text",
+                  "id": "PYr5m",
+                  "name": "小Cue",
+                  "context": "span",
+                  "fill": "#91a1b8",
+                  "content": "小Cue",
+                  "lineHeight": 1.55,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
             },
             {
-              "type": "text",
-              "id": "h2TFe",
-              "name": "zhang.yunhao.demo@catl.com",
-              "fill": "#294460",
-              "textGrowth": "fixed-width",
+              "type": "frame",
+              "id": "tsuSO",
+              "name": "button",
+              "context": "button",
               "width": "fill_container",
-              "content": "zhang.yunhao.demo@catl.com",
-              "fontFamily": "Inter",
-              "fontSize": 12,
-              "fontWeight": "normal"
+              "height": 60,
+              "cornerRadius": 15,
+              "layout": "vertical",
+              "gap": 4,
+              "padding": 2,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hXKcS",
+                  "name": "svg",
+                  "context": "ListTodo - svg",
+                  "clip": true,
+                  "width": 21,
+                  "height": 21,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 0.875,
+                      "id": "nSOd7",
+                      "x": 2.625,
+                      "y": 4.375,
+                      "width": 5.25,
+                      "height": 5.25,
+                      "stroke": "#91A1B8",
+                      "strokeWidth": 1.75,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    },
+                    {
+                      "type": "path",
+                      "id": "ooA4k",
+                      "x": 2.625,
+                      "y": 5.25,
+                      "geometry": "M0 9.625l1.75 1.75 3.5-3.5m3.5-7.875l7 0m-7 5.25l7 0m-7 5.25l7 0",
+                      "width": 15.75,
+                      "height": 11.375,
+                      "stroke": "#91A1B8",
+                      "strokeWidth": 1.75,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "zI8Oz",
+                  "name": "目标",
+                  "context": "span",
+                  "fill": "#91a1b8",
+                  "content": "目标",
+                  "lineHeight": 1.55,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
             },
             {
-              "type": "text",
-              "id": "fCtws",
-              "name": "使用前提：明确问题、准备资料，并确认支持归口。",
-              "fill": "#8A9CB5",
-              "textGrowth": "fixed-width",
+              "type": "frame",
+              "id": "LyBUl",
+              "name": "button",
+              "context": "button",
               "width": "fill_container",
-              "content": "使用前提：明确问题、准备资料，并确认支持归口。",
-              "fontFamily": "Inter",
-              "fontSize": 12,
-              "fontWeight": "normal"
+              "height": 60,
+              "cornerRadius": 15,
+              "layout": "vertical",
+              "gap": 4,
+              "padding": 2,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SSZst",
+                  "name": "svg",
+                  "context": "Blocks - svg",
+                  "clip": true,
+                  "width": 21,
+                  "height": 21,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 0.875,
+                      "id": "g67now",
+                      "x": 12.25,
+                      "y": 2.625,
+                      "width": 6.125,
+                      "height": 6.125,
+                      "stroke": "#91A1B8",
+                      "strokeWidth": 1.75,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    },
+                    {
+                      "type": "path",
+                      "id": "bhzH9",
+                      "x": 2.625,
+                      "y": 6.125,
+                      "geometry": "M6.125 12.25l0-11.375c0-0.48325-0.39175-0.875-0.875-0.875l-4.375 0c-0.48325 0-0.875 0.39175-0.875 0.875l0 10.5c0 0.48325 0.39175 0.875 0.875 0.875l10.5 0c0.48325 0 0.875-0.39175 0.875-0.875l0-4.375c0-0.48325-0.39175-0.875-0.875-0.875l-11.375 0",
+                      "width": 12.25,
+                      "height": 12.25,
+                      "stroke": "#91A1B8",
+                      "strokeWidth": 1.75,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "dXU0u",
+                  "name": "工具箱",
+                  "context": "span",
+                  "fill": "#91a1b8",
+                  "content": "工具箱",
+                  "lineHeight": 1.55,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
             }
           ]
         }
